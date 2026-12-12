@@ -21,7 +21,7 @@
       "variabel": "latensi_ms",
       "kurva": "bahu_kiri",
       "titik": [30, 40],
-      "sumber": "Sesi 2 (kalimat A); Sesi 3 (00:18-00:36)"
+      "sumber": "Sesi 2 (kalimat A); Sesi 3 (00:18-00:34)"
     },
     {
       "kode": "G02",
@@ -30,7 +30,7 @@
       "variabel": "latensi_ms",
       "kurva": "trapesium",
       "titik": [30, 40, 80, 100],
-      "sumber": "Sesi 2 (kalimat A); Sesi 3 (00:36-00:52)"
+      "sumber": "Sesi 2 (kalimat A); Sesi 3 (00:36-00:50)"
     },
     {
       "kode": "G03",
@@ -39,7 +39,7 @@
       "variabel": "latensi_ms",
       "kurva": "bahu_kanan",
       "titik": [80, 100],
-      "sumber": "Sesi 2 (kalimat B); Sesi 3 (00:52-01:09)"
+      "sumber": "Sesi 2 (kalimat B); Sesi 3 (00:52-01:03)"
     },
     {
       "kode": "G04",
@@ -66,7 +66,7 @@
       "variabel": "download_mbps",
       "kurva": "bahu_kanan",
       "titik": [10, 15],
-      "sumber": "Sesi 2; Sesi 3 (01:28-01:46); Sesi 4 (kalimat C, 00:47-00:58)"
+      "sumber": "Sesi 2; Sesi 3 (01:21-01:37); Sesi 4 (kalimat C, 00:47-00:58)"
     },
     {
       "kode": "G07",
@@ -98,35 +98,35 @@
       "nama": "Ping ke router sudah tinggi",
       "tipe": "observasi",
       "pertanyaan": "Apakah hasil uji ping ke router sudah tinggi?",
-      "sumber": "Sesi 2 (kalimat E); Sesi 3 (01:46-02:04)"
+      "sumber": "Sesi 2 (kalimat E); Sesi 3 (01:39-01:51)"
     },
     {
       "kode": "G11",
       "nama": "Ping ke router normal, tetapi ping ke luar tinggi",
       "tipe": "observasi",
       "pertanyaan": "Apakah ping ke router normal tetapi ping ke tujuan luar tinggi?",
-      "sumber": "Sesi 2 (kalimat E); Sesi 3 (02:04-02:23)"
+      "sumber": "Sesi 2 (kalimat E); Sesi 3 (01:52-02:07)"
     },
     {
       "kode": "G12",
       "nama": "Hanya situs atau gim tertentu yang lambat",
       "tipe": "observasi",
       "pertanyaan": "Apakah kelambatan hanya terjadi pada situs atau gim tertentu saja?",
-      "sumber": "Sesi 2 (kalimat E); Sesi 3 (02:23-02:49); Sesi 4 (kalimat F)"
+      "sumber": "Sesi 2 (kalimat E); Sesi 3 (02:08-02:31); Sesi 4 (kalimat F)"
     },
     {
       "kode": "G13",
       "nama": "Sinyal jaringan atau Wi-Fi terganggu",
       "tipe": "observasi",
       "pertanyaan": "Apakah sinyal Wi-Fi atau jaringan terlihat lemah/terganggu?",
-      "sumber": "Sesi 2 (kalimat G); Sesi 3 (02:49-03:06)"
+      "sumber": "Sesi 2 (kalimat G); Sesi 3 (02:31-02:42)"
     },
     {
       "kode": "G14",
       "nama": "Kapasitas jaringan sedang penuh",
       "tipe": "observasi",
       "pertanyaan": "Apakah kapasitas jaringan sedang penuh atau banyak beban unduhan/streaming?",
-      "sumber": "Sesi 2 (kalimat G); Sesi 3 (03:06-03:23)"
+      "sumber": "Sesi 2 (kalimat G); Sesi 3 (02:43-02:54)"
     },
     {
       "kode": "G15",
@@ -198,7 +198,7 @@
       "if": ["G01", "G06", "G07"],
       "then": "P01",
       "cf": 0.90,
-      "sumber": "Sesi 2 (A, D); Sesi 3 (00:18-00:36); S4 (C)",
+      "sumber": "Sesi 2 (A, D); Sesi 3 (00:18-00:34); S4 (C)",
       "footnote": "Ditetapkan 0,90 karena ketiga parameter memenuhi kategori terbaik menurut pakar ('paling baik', 'cukup baik', 'cukup banget')."
     },
     {
@@ -206,7 +206,7 @@
       "if": ["G02", "G05", "G07"],
       "then": "P02",
       "cf": 0.85,
-      "sumber": "Sesi 2 (A, D); Sesi 3 (00:36-00:52); S4 (C)",
+      "sumber": "Sesi 2 (A, D); Sesi 3 (00:36-00:50); S4 (C)",
       "footnote": "Ditetapkan 0,85 karena pakar menyatakan rentang tersebut sesuai pada kategori cukup."
     },
     {
@@ -214,7 +214,7 @@
       "if": ["G01", "G05"],
       "then": "P02",
       "cf": 0.80,
-      "sumber": "Sesi 3 (00:18-00:36); Sesi 4 (C)",
+      "sumber": "Sesi 3 (00:18-00:34); Sesi 4 (C)",
       "footnote": "Ditetapkan 0,80; meski latensi baik, download sekitar 10 Mbps membatasi kualitas keseluruhan menjadi cukup."
     },
     {
@@ -222,7 +222,7 @@
       "if": ["G02", "G06"],
       "then": "P02",
       "cf": 0.80,
-      "sumber": "Sesi 2 (A); Sesi 3 (00:36-00:52, 03:23-03:43)",
+      "sumber": "Sesi 2 (A); Sesi 3 (00:36-00:50, 02:55-03:10)",
       "footnote": "Ditetapkan 0,80 sesuai penegasan pakar bahwa latensi menentukan kategori akhir (latensi cukup menghasilkan kualitas cukup)."
     },
     {
@@ -230,7 +230,7 @@
       "if": ["G03"],
       "then": "P03",
       "cf": 0.90,
-      "sumber": "Sesi 2 (B); Sesi 3 (00:52-01:09)",
+      "sumber": "Sesi 2 (B); Sesi 3 (00:52-01:03)",
       "footnote": "Ditetapkan 0,90 dari ungkapan pakar 'paling buruk banget' untuk latensi di atas 100 ms."
     },
     {
@@ -262,7 +262,7 @@
       "if": ["G10"],
       "then": "P04",
       "cf": 0.85,
-      "sumber": "Sesi 2 (E); Sesi 3 (01:46-02:04)",
+      "sumber": "Sesi 2 (E); Sesi 3 (01:39-01:51)",
       "footnote": "Ditetapkan 0,85 dari pernyataan pakar 'yang paling pertama ya saya cek dulu'."
     },
     {
@@ -270,7 +270,7 @@
       "if": ["G11"],
       "then": "P05",
       "cf": 0.90,
-      "sumber": "Sesi 2 (E); Sesi 3 (02:04-02:23)",
+      "sumber": "Sesi 2 (E); Sesi 3 (01:52-02:07)",
       "footnote": "Ditetapkan 0,90 dari pernyataan pakar 'harus dari penyedia layanan dulu, sesuai yang di situ'."
     },
     {
@@ -278,7 +278,7 @@
       "if": ["G12"],
       "then": "P06",
       "cf": 0.65,
-      "sumber": "Sesi 3 (02:23-02:49); Sesi 4 (F, 01:12-01:17)",
+      "sumber": "Sesi 3 (02:08-02:31); Sesi 4 (F, 01:12-01:17)",
       "footnote": "Ditetapkan 0,65 karena pakar menegaskan 'tidak pasti juga di situ, cuman kemungkinan besar ada di situ'."
     },
     {
@@ -286,7 +286,7 @@
       "if": ["G03", "G13"],
       "then": "P07",
       "cf": 0.80,
-      "sumber": "Sesi 2 (G); Sesi 3 (02:49-03:06)",
+      "sumber": "Sesi 2 (G); Sesi 3 (02:31-02:42)",
       "footnote": "Ditetapkan 0,80 dari pernyataan pakar 'yang paling pertama ya saya curigai ya sinyal dulu'."
     },
     {
@@ -294,7 +294,7 @@
       "if": ["G03", "G14"],
       "then": "P08",
       "cf": 0.80,
-      "sumber": "Sesi 2 (G); Sesi 3 (03:06-03:23)",
+      "sumber": "Sesi 2 (G); Sesi 3 (02:43-02:54)",
       "footnote": "Ditetapkan 0,80 dari pernyataan pakar 'itu juga sering sih, di kapasitasnya biasanya dilihat'."
     },
     {
@@ -336,28 +336,28 @@
       "if": ["P04"],
       "tindakan": "Periksa perangkat Wi-Fi atau router terlebih dahulu.",
       "syarat": 1,
-      "sumber": "Sesi 3 (03:43-04:08)"
+      "sumber": "Sesi 3 (03:19-03:41)"
     },
     {
       "id": "T5",
       "if": ["P04", "G15"],
       "tindakan": "Restart router terlebih dahulu karena gangguan baru muncul.",
       "syarat": 2,
-      "sumber": "Sesi 3 (H, 04:24-05:06); Sesi 4 (H, 01:18-01:33)"
+      "sumber": "Sesi 3 (H, 03:54-04:28); Sesi 4 (H, 01:18-01:33)"
     },
     {
       "id": "T6",
       "if": ["P04", "G16"],
       "tindakan": "Jangan di-restart terus; periksa router lebih lanjut atau hubungi penyedia layanan (ISP).",
       "syarat": 2,
-      "sumber": "Sesi 3 (H, 04:24-05:06); Sesi 4 (H, 01:18-01:33)"
+      "sumber": "Sesi 3 (H, 03:54-04:28); Sesi 4 (H, 01:18-01:33)"
     },
     {
       "id": "T7",
       "if": ["P05"],
       "tindakan": "Hubungi penyedia layanan internet (ISP).",
       "syarat": 1,
-      "sumber": "Sesi 3 (04:08-04:24)"
+      "sumber": "Sesi 3 (03:42-03:53)"
     },
     {
       "id": "T8",
@@ -380,7 +380,7 @@
       "if": ["P08"],
       "tindakan": "Periksa kapasitas jaringan dan batasi aktivitas atau pengguna yang menyedot bandwidth besar.",
       "syarat": 1,
-      "sumber": "Sesi 3 (05:06-05:27)"
+      "sumber": "Sesi 3 (04:29-04:45)"
     }
   ]
 }
